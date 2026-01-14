@@ -24,7 +24,7 @@ const Products = () => {
 
     if (loading) {
         return (
-            <div className="d-flex justify-content-center align-items-center" style={{ minHeight: '60vh' }}>
+            <div className="d-flex justify-content-center align-items-center loading-min-vh-60">
                 <div className="spinner-border text-primary" role="status">
                     <span className="visually-hidden">Loading...</span>
                 </div>
@@ -37,14 +37,14 @@ const Products = () => {
             <div className="text-center mb-5 fade-in-up">
                 <span className="hero-subtitle mb-2">Our Collection</span>
                 <h2 className="display-4 fw-bold">Explore <span className="text-brand">Trends</span></h2>
-                <p className="text-muted mx-auto" style={{ maxWidth: '600px' }}>
+                <p className="text-muted mx-auto max-w-600">
                     Carefully selected items that combine quality craftmanship with modern aesthetic.
                 </p>
             </div>
 
             <div className='row g-4'>
-                {products.map((item, index) => (
-                    <div key={item.id} className={`col-12 col-sm-6 col-md-4 col-lg-3 fade-in-up`} style={{ animationDelay: `${index * 0.05}s` }}>
+                {products.map((item) => (
+                    <div key={item.id} className={`col-12 col-sm-6 col-md-4 col-lg-3 fade-in-up`}>
                         <div className="product-card">
                             <div className="product-card-image-wrap">
                                 <img
@@ -53,7 +53,7 @@ const Products = () => {
                                     alt={item.title}
                                 />
                             </div>
-                            <div className="d-flex flex-column flex-grow-1">
+                            <div className="d-flex flex-column">
                                 <div className="d-flex justify-content-between align-items-start mb-2">
                                     <span className="badge-premium">{item.category}</span>
                                     <div className="product-price">${item.price}</div>
@@ -67,7 +67,7 @@ const Products = () => {
                                             <i key={i} className={`bi bi-star${i < Math.floor(item.rating?.rate || 0) ? '-fill' : ''}`}></i>
                                         ))}
                                     </div>
-                                    <Link to={`../product-item/${item.id}`} className="btn-premium py-2 px-3 fw-bold" style={{ fontSize: '0.85rem' }}>
+                                    <Link to={`../product-item/${item.id}`} className="btn-premium py-2 px-3 fw-bold products-details-btn">
                                         Details
                                     </Link>
                                 </div>
@@ -76,9 +76,6 @@ const Products = () => {
                     </div>
                 ))}
             </div>
-
-            {/* Bootstrap Icons */}
-            <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" />
         </div>
     )
 }

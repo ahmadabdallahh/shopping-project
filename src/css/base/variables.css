@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap');
+
+:root {
+    /* Primary Palette - Modern Rose/Crimson */
+    --primary: #f43f5e;
+    --primary-hover: #e11d48;
+    --primary-soft: #fff1f2;
+    --primary-gradient: linear-gradient(135deg, #f43f5e 0%, #fb7185 100%);
+
+    /* Neutral Palette */
+    --bg-main: #fdfdfd;
+    --bg-card: #ffffff;
+    --text-main: #0f172a;
+    --text-muted: #64748b;
+    --border: #f1f5f9;
+    --border-hover: #e2e8f0;
+
+    /* Accents & Effects */
+    --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+    --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+    --shadow-lg: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+    --shadow-premium: 0 25px 50px -12px rgba(244, 63, 94, 0.15);
+
+    --radius: 16px;
+    --radius-lg: 32px;
+    --radius-pill: 9999px;
+
+    --transition-fast: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition: 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}

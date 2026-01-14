@@ -1,0 +1,11 @@
+.form-control {
+    padding: 12px 20px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    transition: var(--transition-fast);
+}
+
+.form-control:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 4px rgba(244, 63, 94, 0.1);
+}

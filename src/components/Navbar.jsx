@@ -45,7 +45,7 @@ const Navbar = () => {
                             <NavLink className={({ isActive }) => `nav-link nav-link-custom ${isActive ? 'active-link' : ''}`} to="/contact">Contact</NavLink>
                         </li>
                         <li className="nav-item ms-lg-3">
-                            <button className="btn btn-dark rounded-pill px-4 py-2 fw-bold d-flex align-items-center gap-2" style={{ fontSize: '0.9rem' }}>
+                            <button className="btn btn-dark rounded-pill px-4 py-2 fw-bold d-flex align-items-center gap-2 navbar-login-btn">
                                 <i className="bi bi-person-fill"></i>
                                 Login
                             </button>
@@ -53,8 +53,6 @@ const Navbar = () => {
                     </ul>
                 </div>
             </div>
-
-            <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" />
         </nav>
     )
 }

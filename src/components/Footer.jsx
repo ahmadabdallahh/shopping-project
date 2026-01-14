@@ -8,16 +8,16 @@ const Footer = () => {
                 <div className="row g-5">
                     <div className="col-lg-4">
                         <Link className="navbar-brand d-flex align-items-center mb-4" to="/">
-                            <span className="brand-icon" style={{ width: '36px', height: '36px', fontSize: '1rem' }}>S</span>
-                            <span className="brand-text" style={{ fontSize: '1.4rem' }}>SHOP<span className="text-brand">LY</span></span>
+                            <span className="brand-icon footer-brand-icon">S</span>
+                            <span className="brand-text footer-brand-text">SHOP<span className="text-brand">LY</span></span>
                         </Link>
-                        <p className="text-muted mb-4 pe-lg-5" style={{ fontSize: '0.95rem' }}>
+                        <p className="text-muted mb-4 pe-lg-5 footer-desc">
                             Elevating your lifestyle through curated collections and premium quality. Experience shopping redesigned.
                         </p>
                         <div className="d-flex gap-3">
-                            <a href="#" className="contact-icon-box" style={{ width: '36px', height: '36px', fontSize: '1rem', background: 'var(--border)' }}><i className="bi bi-facebook text-dark"></i></a>
-                            <a href="#" className="contact-icon-box" style={{ width: '36px', height: '36px', fontSize: '1rem', background: 'var(--border)' }}><i className="bi bi-instagram text-dark"></i></a>
-                            <a href="#" className="contact-icon-box" style={{ width: '36px', height: '36px', fontSize: '1rem', background: 'var(--border)' }}><i className="bi bi-twitter-x text-dark"></i></a>
+                            <a href="#" className="contact-icon-box icon-box-36 icon-box-border"><i className="bi bi-facebook text-dark"></i></a>
+                            <a href="#" className="contact-icon-box icon-box-36 icon-box-border"><i className="bi bi-instagram text-dark"></i></a>
+                            <a href="#" className="contact-icon-box icon-box-36 icon-box-border"><i className="bi bi-twitter-x text-dark"></i></a>
                         </div>
                     </div>
 
@@ -48,7 +48,7 @@ const Footer = () => {
                             <input type="email" className="form-control bg-light border-0" placeholder="your@email.com" />
                             <button className="btn btn-dark px-4 fw-bold">Join</button>
                         </div>
-                        <small className="text-muted" style={{ fontSize: '0.75rem' }}>We respect your privacy. No spam, ever.</small>
+                        <small className="text-muted footer-privacy">We respect your privacy. No spam, ever.</small>
                     </div>
                 </div>
 
@@ -60,8 +60,6 @@ const Footer = () => {
                     </div>
                 </div>
             </div>
-
-            <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" />
         </footer>
     )
 }

@@ -1,0 +1,45 @@
+.footer-custom {
+    background: #fff;
+    border-top: 1px solid var(--border);
+    padding: 6rem 0 3rem;
+}
+
+.footer-link {
+    color: var(--text-muted) !important;
+    text-decoration: none;
+    font-weight: 500;
+    transition: var(--transition-fast);
+}
+
+.footer-link:hover {
+    color: var(--primary) !important;
+    transform: translateX(5px);
+}
+
+.footer-brand-icon {
+    width: 36px;
+    height: 36px;
+    font-size: 1rem;
+}
+
+.footer-brand-text {
+    font-size: 1.4rem;
+}
+
+.footer-desc {
+    font-size: 0.95rem;
+}
+
+.footer-privacy {
+    font-size: 0.75rem;
+}
+
+.icon-box-36 {
+    width: 36px;
+    height: 36px;
+    font-size: 1rem;
+}
+
+.icon-box-border {
+    background: var(--border);
+}

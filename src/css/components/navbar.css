@@ -1,0 +1,60 @@
+.navbar-custom {
+    padding: 1rem 0;
+    transition: var(--transition);
+}
+
+.glass {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.brand-icon {
+    background: var(--primary-gradient);
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: 800;
+    margin-right: 12px;
+    box-shadow: var(--shadow-md);
+}
+
+.brand-text {
+    font-size: 1.6rem;
+    font-weight: 900;
+    color: var(--text-main);
+    letter-spacing: -0.04em;
+}
+
+.nav-link-custom {
+    font-weight: 600;
+    color: var(--text-muted) !important;
+    padding: 0.5rem 1.25rem;
+    position: relative;
+    transition: var(--transition-fast);
+}
+
+.nav-link-custom:hover,
+.nav-link-custom.active-link {
+    color: var(--primary) !important;
+}
+
+.active-link::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 1.25rem;
+    right: 1.25rem;
+    height: 3px;
+    background: var(--primary);
+    border-radius: 99px;
+}
+
+.navbar-login-btn {
+    font-size: 0.9rem;
+}

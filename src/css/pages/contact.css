@@ -1,0 +1,36 @@
+.contact-sidebar {
+    background: var(--primary-gradient);
+    padding: 4rem;
+    color: white;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.contact-info-item {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.contact-icon-box {
+    width: 50px;
+    height: 50px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+}
+
+.contact-touch-highlight {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.icon-box-40 {
+    width: 40px;
+    height: 40px;
+}

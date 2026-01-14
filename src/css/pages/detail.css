@@ -1,0 +1,33 @@
+.detail-card {
+    background: white;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-premium);
+    overflow: hidden;
+    padding: 4rem;
+}
+
+@media (max-width: 768px) {
+    .detail-card {
+        padding: 2rem;
+    }
+}
+
+.product-detail-image-wrap {
+    background: #fff;
+    padding: 3rem;
+    border-radius: var(--radius);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: var(--transition);
+}
+
+.product-detail-image {
+    max-height: 500px;
+    width: auto;
+    object-fit: contain;
+}
+
+.product-description {
+    line-height: 1.8;
+}

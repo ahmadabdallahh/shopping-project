@@ -25,7 +25,7 @@ const ProductItem = () => {
 
     if (loading) {
         return (
-            <div className="d-flex justify-content-center align-items-center" style={{ minHeight: '60vh' }}>
+            <div className="d-flex justify-content-center align-items-center loading-min-vh-60">
                 <div className="spinner-border text-primary" role="status">
                     <span className="visually-hidden">Loading...</span>
                 </div>
@@ -77,7 +77,7 @@ const ProductItem = () => {
                                 <span className="display-4 fw-bold text-brand">${product.price}</span>
                             </div>
 
-                            <p className="lead text-muted mb-5" style={{ lineHeight: '1.8' }}>
+                            <p className="lead text-muted mb-5 product-description">
                                 {product.description}
                             </p>
 
@@ -95,13 +95,13 @@ const ProductItem = () => {
                                 <div className="row g-4 pt-2">
                                     <div className="col-sm-6">
                                         <div className="d-flex align-items-center gap-3">
-                                            <div className="contact-icon-box" style={{ width: '40px', height: '40px', background: 'var(--border)' }}>🚚</div>
+                                            <div className="contact-icon-box icon-box-40 icon-box-border">🚚</div>
                                             <div className="small fw-bold">Free Express Delivery</div>
                                         </div>
                                     </div>
                                     <div className="col-sm-6">
                                         <div className="d-flex align-items-center gap-3">
-                                            <div className="contact-icon-box" style={{ width: '40px', height: '40px', background: 'var(--border)' }}>🛡️</div>
+                                            <div className="contact-icon-box icon-box-40 icon-box-border">🛡️</div>
                                             <div className="small fw-bold">2 Year Warranty</div>
                                         </div>
                                     </div>
@@ -111,9 +111,6 @@ const ProductItem = () => {
                     </div>
                 </div>
             </div>
-
-            {/* Bootstrap Icons */}
-            <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" />
         </div>
     )
 }
